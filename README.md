@@ -9,7 +9,7 @@ The Harbor Hellcats just got a point back. Did your scoreboard update? Did your 
 > [!WARNING]
 > **Keep this off the live scoreboard.** Use a dedicated test instance you control. The script writes to CRG and makes a new game current on every connected screen. It keeps writing to the current game, so stop the script before switching games. Stopping it leaves the test game in CRG.
 
-[Open the field guide and fillable test record](./Documentation/CRGFCKR 5000 Field Guide.pdf) · [Python script](CRGFCKR_5000.py) · [License](LICENSE)
+[Open the field guide and fillable test record](./Documentation/CRGFCKR%205000%20Field%20Guide.pdf) · [Python script](CRGFCKR_5000.py) · [License](LICENSE)
 
 ## Run your first game
 
@@ -117,7 +117,7 @@ This is a stress test, not a perfect simulation. It plays on even if foul-outs l
 - **The period clock moves back a second or two.** That can happen when the script undoes a false start or a jam ended by mistake.
 - **An overlay is out of sync.** Capture both displays before refreshing. Check where the mismatch appears first, then repeat the run with CRG alone.
 
-For a bug report, include the command, script version, game number, CRG and Python versions, operating system, period, jam, clock, expected result and what actually happened. Include the connected app and version if relevant. Page 7 of the [field guide](CRGFCKR-5000-Field-Guide.pdf) has a fillable report. Remove private addresses and other identifying details before sharing logs or screenshots.
+For a bug report, include the command, script version, game number, CRG and Python versions, operating system, period, jam, clock, expected result and what actually happened. Include the connected app and version if relevant. Page 7 of the [field guide](./Documentation/CRGFCKR%205000%20Field%20Guide.pdf) has a fillable report. Remove private addresses and other identifying details before sharing logs or screenshots.
 
 ## License
 
