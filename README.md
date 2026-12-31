@@ -1,5 +1,3 @@
-![CRGFCKR 5000. No mercy, just jams.](assets/crgfckr-5000.svg)
-
 # CRGFCKR 5000
 
 **Version 1.0** · Follows [The Rules of Flat Track Roller Derby](https://rules.wftda.com), January 1, 2025
