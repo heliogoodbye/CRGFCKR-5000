@@ -9,7 +9,7 @@ The Harbor Hellcats just got a point back. Did your scoreboard update? Did your 
 > [!WARNING]
 > **Keep this off the live scoreboard.** Use a dedicated test instance you control. The script writes to CRG and makes a new game current on every connected screen. It keeps writing to the current game, so stop the script before switching games. Stopping it leaves the test game in CRG.
 
-[Open the field guide and fillable test record](Documentation/CRGFCKR 5000 Field Guide.pdf) · [Python script](CRGFCKR_5000.py) · [License](LICENSE)
+[Open the field guide and fillable test record](/Documentation/CRGFCKR 5000 Field Guide.pdf) · [Python script](CRGFCKR_5000.py) · [License](LICENSE)
 
 ## Run your first game
 
