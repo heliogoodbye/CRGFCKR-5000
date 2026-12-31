@@ -4,7 +4,7 @@
 
 The Harbor Hellcats just got a point back. Did your scoreboard update? Did your broadcast graphic? And why does the jam appear twice?
 
-**CRGFCKR 5000** runs a simulated roller derby game through a real instance of CRG ScoreBoard. It creates the teams, fields the lineups, runs the clocks and makes the occasional spectacularly bad decision at the scoring table. Use it to test CRG on its own or rehearse with overlays, stats tools and Thin Mint Announcer’s View.
+**CRGFCKR 5000** runs a simulated roller derby game through a real instance of CRG ScoreBoard. It creates the teams, fields the lineups, runs the clocks and makes the occasional spectacularly bad decision at the scoring table. Use it to test CRG on its own or rehearse with overlays, stats tools and [Thin Mint Announcer’s View](https://github.com/heliogoodbye/Thin-Mint-Announcers-View).
 
 > [!WARNING]
 > **Keep this off the live scoreboard.** Use a dedicated test instance you control. The script writes to CRG and makes a new game current on every connected screen. It keeps writing to the current game, so stop the script before switching games. Stopping it leaves the test game in CRG.
